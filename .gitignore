@@ -1,0 +1,25 @@
+# Gradle
+.gradle
+build/
+
+# Kotlin
+.konan/
+kotlin-js-store/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Local Binaries
+*.kexe
+*.exe
+genpass
+genpass-intel
+
+# Packages
+The password generator package/
+PwGeneratorApple/
+PwGeneratorWeb/
